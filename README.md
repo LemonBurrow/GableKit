@@ -6,6 +6,12 @@ Choose a shop, a world and a seed. GableKit draws a south-facing building
 as a transparent PNG and saves the design so you can draw it again offline.
 Use the images commercially without attribution. The [code is MIT licensed](LICENSE).
 
+**[Try it in your browser](https://lemonburrow.github.io/GableKit/)**, free and
+with no sign-in. Type a world and a use, pick one of three buildings and save
+the PNG. The page speaks English, 한국어, 日本語, 繁體中文, 简体中文, Português,
+Deutsch, Français and Español. Its source and license notes are in
+[web](web/README.md).
+
 ## One bookshop, four worlds
 
 The same seed (7), lot (5 × 4) and door column (2) run through all four
