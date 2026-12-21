@@ -1,0 +1,24 @@
+GableKit web edition - licenses
+===============================
+
+GableKit generator (the gablekit Python package inside core-0.2.1.zip)
+  Copyright (c) 2026 Lemon Burrow. MIT License. The full license text and
+  notices are inside that archive (tool/gablekit/LICENSE and NOTICES.md) and
+  at https://github.com/LemonBurrow/GableKit
+
+Generated images
+  You can use images generated with GableKit in personal and commercial
+  projects without attribution. You remain responsible for rights to any
+  material you add.
+
+Web adapter (every other file in this folder, and studio.py in the archive)
+  Copyright (c) 2026 Lemon Burrow. All rights reserved. The MIT License
+  does not cover these files.
+
+Loaded at run time from the jsDelivr CDN, not included here
+  Pyodide 0.29.3 - Mozilla Public License 2.0
+    https://github.com/pyodide/pyodide/tree/0.29.3
+  Python standard library - Python Software Foundation License
+    https://docs.python.org/3/license.html
+  Pillow 11.3.0 - MIT-CMU License, with bundled libraries under their own terms
+    https://github.com/python-pillow/Pillow/blob/11.3.0/LICENSE
