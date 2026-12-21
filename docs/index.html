@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-edition="static" data-host="GitHub Pages"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; worker-src 'self'">
+<meta name="description" content="Type a world and a use, and get three transparent pixel-art buildings drawn in your browser. Free, no account.">
+<title>GableKit · Lemon Burrow</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<header><div class="wrap row">
+<div class="brand"><svg viewBox="0 0 20 20" width="48" shape-rendering="crispEdges" aria-hidden="true">
+<path fill="#295846" d="M8 4V1h3v2h2V1h5v3h-2v2h-5v2H8z"/>
+<path fill="#273830" d="M7 4h5v2h3v2h2v2h2v2h-2v7H3v-7H1v-2h2V8h2V6h2z"/>
+<path fill="#ef6940" d="M7 6h5v2h3v2h2v2h-3v-2h-2V8H8v2H6v2H3v-2h2V8h2z"/>
+<path fill="#ffce4a" d="M5 13h2v-2h2V9h2v2h2v2h2v4h-3v-4H8v4H5z"/></svg>
+<span><small>LEMON BURROW</small>GableKit</span></div>
+<nav class="row"><a href="https://gablekit.spunky-cream-9678.chatgpt.site" rel="noopener noreferrer" target="_blank" data-t="staticSite">Public gallery ↗</a><select id="lang"></select></nav></div></header>
+<main class="wrap"><section id="maker">
+<div class="row"><h1 data-t="headline">Build a house</h1><button id="quick" aria-pressed="true" data-t="quick"></button><button id="detail" data-t="detail"></button><button id="custom" data-t="custom"></button><button id="load" data-t="load"></button>
+<input hidden type="file" accept=".json" id="file"></div>
+<form id="build" class="row">
+<label><span></span><input id="world" maxlength="240" required></label>
+<label><span></span><input id="use" maxlength="240" required></label>
+<label hidden><span></span><textarea id="prompt" maxlength="600"></textarea></label>
+<div id="settings" hidden></div><button class="cta" id="create" data-t="create"></button></form>
+<div class="row hints"><details><summary data-t="words"></summary><p data-t="vocab"></p><dl id="lexicon"></dl></details><p id="status" role="status"></p><button id="retry" hidden data-t="retry"></button></div>
+</section>
+<section id="results" hidden><h2></h2><p id="notes"></p><div class="grid" id="choices"></div></section>
+<div class="row tools"><h2 id="heading"></h2></div>
+<p id="notice" role="alert"></p><div id="gallery" class="grid"></div>
+<footer><div class="row"><strong>© Lemon Burrow　✦　GableKit 0.2.1</strong><a href="https://github.com/LemonBurrow/GableKit" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div>
+<p data-t="license">You can use generated images in personal and commercial projects without attribution. The MIT license covers the standalone GableKit generator. The web adapter is excluded.</p>
+<p><a href="https://github.com/LemonBurrow/GableKit/issues" rel="noopener noreferrer" target="_blank">GitHub Issues ↗</a></p>
+<details><summary data-t="staticPolicy"></summary><p data-t="staticPrivacy"></p></details>
+<p><a href="https://pyodide.org/en/0.29.3/" rel="noopener noreferrer" target="_blank">Pyodide 0.29.3</a> · <a href="https://github.com/python-pillow/Pillow/tree/11.3.0" rel="noopener noreferrer" target="_blank">Pillow 11.3.0</a> · <a href="https://cdn.jsdelivr.net/pyodide/v0.29.3/full/pyodide-lock.json" rel="noopener noreferrer" target="_blank">jsDelivr CDN</a></p></footer>
+</main><dialog aria-labelledby="dialog-title"><button id="close">×</button><div id="panel"></div><p id="alert" role="alert"></p></dialog>
+<output hidden role="status"></output>
+<script src="i18n.js" defer></script><script src="words.js" defer></script><script src="app.js" defer></script></html>

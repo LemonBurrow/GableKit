@@ -1,0 +1,92 @@
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--paper:#faf7ed;--ink:#233e35;--muted:#596b5c;--rule:#d6d6be;--fire:#a73f24}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:min(92%,1230px);margin:auto}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule)} header .wrap{min-height:88px;justify-content:space-between}
+.brand{display:flex;gap:10px;align-items:center;font:bold 1.9rem/.97 Georgia;color:inherit;text-decoration:none;letter-spacing:-1px}
+small{display:block;font:bold .64rem/1.6 monospace;letter-spacing:1.6px;color:var(--fire)}
+button,input,select,textarea,summary{font:inherit;color:inherit;cursor:pointer;min-width:0}
+button,select{border:0;background:none;font-weight:650;padding:9px 11px;border-radius:7px;min-height:42px}
+button:hover,summary:hover{color:var(--fire)}button[aria-pressed=true]{background:#e4ead8;color:#245645}
+button:disabled{opacity:.55;cursor:wait}input,select,textarea{background:#fffef8;border:1px solid #bdc5b4;padding:11px;border-radius:6px;max-width:100%}
+input,textarea{cursor:text;width:100%}textarea{min-height:85px;resize:vertical}
+#maker{padding:28px 0 22px;border-bottom:1px solid var(--rule)}
+h1,h2,h3,p{margin:0}h1,h2{font-size:1.48rem;letter-spacing:-.05em;margin-right:12px}
+#load,#search{margin-left:auto}#build{margin-top:14px;align-items:end}
+label{flex:1;min-width:0;font-weight:600;font-size:.9rem}label input,label textarea{display:block;margin-top:5px;font-size:1rem;font-weight:400}
+.cta{background:#235744;color:white;border-bottom:4px solid #143b2b;padding:11px 27px;min-height:49px}
+.cta:hover{background:#a44025;color:white}summary,p,footer{font-size:.92rem;color:var(--muted);margin-top:10px}
+.tools{margin:26px 0 17px}#search{width:200px}.tools input,.tools select{font-size:.94rem;padding:8px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 21px}
+article{position:relative}.tile{width:100%;display:block;text-align:left;padding:0;line-height:1.4}
+.art{position:relative;display:grid;place-items:center;aspect-ratio:1.36;border-radius:10px;overflow:hidden;background-color:#e6e5cc;background-image:radial-gradient(#65755a26 .85px,transparent 1px);background-size:13px 13px}
+article:nth-child(6n+2) .art{background-color:#efdfcc}article:nth-child(6n+3) .art{background-color:#d5e7df}
+article:nth-child(6n+4) .art{background-color:#f4e5bb}article:nth-child(6n+5) .art{background-color:#d9e2e5}article:nth-child(6n+6) .art{background-color:#eaded7}
+img{width:100%;height:100%;position:absolute;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 6px 0 #37403422)}
+.tile:hover .art{outline:2px solid #547a61;outline-offset:2px}
+.tag,.star{position:absolute;top:10px;z-index:1;background:#fffdf3e8;border-radius:5px}
+.tag{left:11px;font-size:.76rem;padding:4px 8px}.star{right:10px;padding:0;width:40px;font-size:1.4rem}
+.tile strong{display:block;margin:13px 0 4px;font-size:1.15rem}.tile em{color:var(--muted);font:400 .9rem sans-serif}
+footer{margin:44px 0;padding:22px 0;border-top:1px solid var(--rule)}#results{margin-top:24px}#choices{margin-top:16px}
+dialog{background:var(--paper);border:0;border-radius:14px;color:inherit;padding:48px 28px 26px;width:min(94%,960px);max-height:92dvh}
+dialog::backdrop{background:#162721aa}#close{position:absolute;right:10px;top:0;font-size:1.6rem}
+#panel{display:grid;grid-template-columns:1.1fr 1fr;gap:25px}#panel>div{min-width:0}#panel .row{gap:6px;margin-top:12px}
+#panel textarea{font:14px/1.5 monospace;min-height:180px}#panel label{display:block;margin-top:10px}
+input[type=checkbox]{width:auto;accent-color:#235744}#panel button:not(.cta){border:1px solid var(--rule)}
+output,#alert:not(:empty){background:#233e35;color:white;padding:14px;border-radius:8px;position:sticky;bottom:0;z-index:3}
+output{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);width:min(90%,560px)}
+@media(max-width:920px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#panel{grid-template-columns:1fr}.tools h2{margin-right:auto}}
+@media(max-width:680px){.wrap{width:92%}.brand{font-size:1.4rem;gap:4px}.brand svg{width:34px}small{font-size:.5rem;letter-spacing:1px}
+.row,nav.row{gap:5px}button{padding:8px;font-size:.9rem}header .wrap{min-height:69px}
+h1,h2{font-size:1.2rem;margin-right:4px}#maker{padding:15px 0}#build .cta{width:100%;margin-top:6px}
+#build label{flex-basis:45%}#build input{padding:10px 7px}#load{padding:5px}
+.tools{margin:17px 0 12px}#search{margin:0;flex:1 1 52%}.grid{grid-template-columns:1fr;gap:22px}dialog{padding:44px 15px 18px}
+#panel .row button{flex:auto}.tools h2{flex:1 1 55%}}
+
+#settings{display:flex;gap:8px;flex-wrap:wrap}#settings select,#panel select{max-width:100%;display:block;font-size:.94rem}
+#settings label{min-width:110px}
+#build:has(#settings:not([hidden])) label:has(textarea){flex-basis:100%}
+@media(max-width:680px){#maker>.row{justify-content:space-between}#maker>.row button{font-size:.8rem;padding:4px}#load{margin:0}#maker h1{font-size:1rem}#settings{width:100%}.tools{margin-top:10px}#maker{padding:7px 0}#build{margin-top:6px}.art{aspect-ratio:1.42}}
+
+a{color:var(--ink)}a:hover{color:var(--fire)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--fire);outline-offset:2px}
+.hints{justify-content:space-between;align-items:baseline}.hints details{flex:1 1 250px}
+#status{font-size:.83rem}.hints summary{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#notice:empty{display:none}#notice{color:var(--fire);margin-bottom:12px}
+#lang,#more{border:1px solid var(--rule)}#more{display:block;margin:28px auto}
+#gallery .art span{font-size:.9rem;color:var(--muted)}
+#panel label:has(input[type=checkbox]){display:flex;gap:.55em;align-items:center}
+#panel input[type=checkbox]{width:18px;height:18px;flex:none;margin:0}
+#panel p,.tile strong,.tile em{white-space:pre-wrap;overflow-wrap:anywhere}
+#panel{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#panel h2{margin-right:0}
+footer summary{font-weight:700}#panel .row label{min-width:120px}
+#panel .art{max-height:45vh;aspect-ratio:auto;height:min(36vw,400px)}
+#panel details p,#panel p{font-size:.875rem}
+@media(max-width:920px){#panel{grid-template-columns:minmax(0,1fr)}#panel .art{height:min(63vw,360px)}}
+@media(max-width:680px){header .wrap{padding:10px 0}.hints{gap:2px}.hints p{margin-top:4px}.hints details{flex-basis:auto}#maker>.row button{min-height:40px;font-size:.86rem}#maker h1{flex-basis:100%;margin-top:6px}
+nav.row{gap:3px}nav.row button{font-size:.85rem;padding:7px}#panel .row label{flex-basis:40%}}
+@media(max-width:480px){header .wrap{justify-content:center}.brand{margin-right:auto}nav.row{width:100%}#lang{margin-left:auto}}
+
+/* Languages: native fonts and line breaking, so Han characters never borrow Korean shapes. */
+:lang(ja) body,body:lang(ja){font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,"Noto Sans JP","Noto Sans CJK JP",sans-serif}
+body:lang(zh-Hant){font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+body:lang(zh-Hans){font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+body:lang(ja),body:lang(zh){word-break:normal;line-break:strict}
+:lang(ja) h1,:lang(ja) h2,:lang(zh) h1,:lang(zh) h2{letter-spacing:0}
+:lang(de) h1,:lang(de) h2,:lang(fr) h1,:lang(fr) h2,:lang(es) h1,:lang(es) h2,:lang(pt) h1,:lang(pt) h2{letter-spacing:-.03em}
+.tile em{font-family:inherit}
+#lang{max-width:11em;padding:8px 9px}nav a{font-weight:650;padding:9px 11px;text-decoration:none}
+dl{margin:10px 0 0;font-size:.92rem;color:var(--muted);display:grid;grid-template-columns:minmax(6.5em,auto) 1fr;gap:4px 14px}
+dt{font-weight:650;color:var(--ink)}dd{margin:0;min-width:0}
+/* itch.io embeds pages with scrolling disabled, so the static edition scrolls inside the body. */
+html[data-edition=static]{height:100%;overflow:hidden}
+html[data-edition=static] body{height:100%;overflow:auto;overscroll-behavior:contain}
+@media(max-width:480px){dl{grid-template-columns:1fr;gap:1px}dd{margin-bottom:7px}nav.row a{padding:7px;font-size:.85rem}}
+/* Narrow phones: longer Latin text gets full-width fields instead of cut text. */
+@media(max-width:480px){#build input::placeholder{font-size:.84rem}#left,#right{width:100%;font-size:.8rem;font-weight:400;padding:9px 2px 9px 9px}
+body:is(:lang(ja),:lang(pt),:lang(de),:lang(fr),:lang(es)) #panel .row label{flex-basis:100%}
+body:is(:lang(pt),:lang(de),:lang(fr),:lang(es)) :is(#heading,#search){flex-basis:100%}
+body:is(:lang(pt),:lang(de),:lang(fr),:lang(es)) #search{order:1}
+body:is(:lang(pt),:lang(de),:lang(fr),:lang(es)) #sort{flex:1 1 auto}}
+@media(min-width:481px){body:is(:lang(ja),:lang(pt),:lang(de),:lang(fr),:lang(es)) #panel .row label{min-width:205px}}
+@media(min-width:681px){body:is(:lang(pt),:lang(de),:lang(fr),:lang(es)) #search{width:306px}}
