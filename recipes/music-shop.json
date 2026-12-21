@@ -1,0 +1,16 @@
+{
+  "name": "music-shop", "roof": "garden", "floors": 1, "materials": ["terracotta"],
+  "bays": [
+    {"opening":"display","canopy":"shade","front":"clear","art":{
+      "sill":[["box",-30,0,60,6,"oak"],["oval",-20,5,40,35,"terracotta"],
+        ["oval",-14,32,28,19,"terracotta"],["box",-4,46,8,27,"oak"],
+        ["box",-7,70,14,8,"brass"],["box",-1,15,2,60,"lime"]],
+      "street":[["box",-26,0,52,7,"oak"],["box",-22,7,9,20,"brass"],
+        ["box",-10,7,9,25,"brass"],["box",2,7,9,32,"brass"],["box",14,7,9,39,"brass"]]}},
+    {"opening":"display","canopy":"lintel","front":"clear","art":{
+      "sill":[["box",-30,0,60,8,"brass"],["box",-24,8,7,64,"brass"],
+        ["box",17,8,7,64,"brass"],["box",-26,69,52,7,"honey"],
+        ["box",-12,8,2,60,"lime"],["box",-6,8,2,60,"lime"],["box",0,8,2,60,"lime"],
+        ["box",6,8,2,60,"lime"],["box",12,8,2,60,"lime"]]}}
+  ]
+}

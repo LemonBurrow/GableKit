@@ -1,0 +1,214 @@
+{
+  "bays": [
+    {
+      "canopy": "lintel",
+      "foot": [
+        169,
+        625
+      ],
+      "form": "veranda",
+      "front": "stack",
+      "opening": "library",
+      "posts": [
+        58,
+        299
+      ],
+      "radius": 70,
+      "sill": 569,
+      "socket": [
+        169,
+        424
+      ],
+      "upper": [
+        169,
+        375
+      ]
+    },
+    {
+      "canopy": "shade",
+      "foot": [
+        563,
+        597
+      ],
+      "form": "veranda",
+      "front": "folio",
+      "opening": "library",
+      "posts": [
+        437,
+        673
+      ],
+      "radius": 74,
+      "sill": 541,
+      "socket": [
+        563,
+        396
+      ],
+      "upper": null
+    }
+  ],
+  "canvas": [
+    736,
+    704
+  ],
+  "clearance": [
+    306,
+    465,
+    430,
+    656
+  ],
+  "covering": "auto",
+  "door": 2,
+  "door_px": [
+    368,
+    656
+  ],
+  "facade": [
+    48,
+    349,
+    687,
+    655
+  ],
+  "form": "auto",
+  "lot": [
+    5,
+    4
+  ],
+  "pivot_px": [
+    48,
+    656
+  ],
+  "recipe": {
+    "bays": [
+      {
+        "canopy": "shade",
+        "front": "folio",
+        "opening": "library"
+      },
+      {
+        "canopy": "lintel",
+        "front": "stack",
+        "opening": "library"
+      }
+    ],
+    "floors": 2,
+    "materials": [
+      "chestnut",
+      "slate"
+    ],
+    "name": "bookshop",
+    "roof": "stepped"
+  },
+  "roof": {
+    "course": 22,
+    "covering": "thatch",
+    "eaves": [
+      12,
+      723
+    ],
+    "fixtures": [],
+    "lift": 40,
+    "material": "oak",
+    "ridge": [
+      126,
+      609
+    ],
+    "structure": "stepped",
+    "tone": -5,
+    "top": 117
+  },
+  "seed": 7,
+  "shell": {
+    "entry": [
+      299,
+      454,
+      437,
+      655
+    ],
+    "form": "veranda",
+    "foundation": 655,
+    "header": 454,
+    "plate": 349,
+    "posts": [
+      58,
+      299,
+      437,
+      673
+    ],
+    "sections": [
+      {
+        "floor": 625,
+        "legs": [
+          80,
+          259
+        ],
+        "level": 424,
+        "loft": 369,
+        "projection": 30,
+        "seat": [
+          58,
+          349,
+          299,
+          349
+        ],
+        "span": [
+          72,
+          267
+        ]
+      },
+      {
+        "floor": 597,
+        "legs": [
+          476,
+          651
+        ],
+        "level": 396,
+        "loft": 357,
+        "projection": 58,
+        "seat": [
+          437,
+          349,
+          673,
+          349
+        ],
+        "span": [
+          468,
+          659
+        ]
+      }
+    ],
+    "supports": [
+      [
+        80,
+        650
+      ],
+      [
+        259,
+        650
+      ],
+      [
+        476,
+        650
+      ],
+      [
+        651,
+        650
+      ],
+      [
+        302,
+        649
+      ],
+      [
+        434,
+        649
+      ]
+    ]
+  },
+  "streams": {
+    "color": 13973561657935992111,
+    "finish": 18009661838503868039,
+    "fittings": 14370938862468987626,
+    "structure": 12842724565130030350
+  },
+  "version": "0.2.0",
+  "world": "east-asian"
+}

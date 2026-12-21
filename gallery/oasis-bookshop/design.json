@@ -1,0 +1,213 @@
+{
+  "bays": [
+    {
+      "canopy": "lintel",
+      "foot": [
+        175,
+        644
+      ],
+      "form": "arcade",
+      "front": "stack",
+      "opening": "library",
+      "posts": [
+        58,
+        299
+      ],
+      "radius": 66,
+      "sill": 588,
+      "socket": [
+        175,
+        443
+      ],
+      "upper": [
+        175,
+        372
+      ]
+    },
+    {
+      "canopy": "shade",
+      "foot": [
+        558,
+        616
+      ],
+      "form": "arcade",
+      "front": "folio",
+      "opening": "library",
+      "posts": [
+        437,
+        673
+      ],
+      "radius": 69,
+      "sill": 560,
+      "socket": [
+        558,
+        415
+      ],
+      "upper": [
+        558,
+        368
+      ]
+    }
+  ],
+  "canvas": [
+    736,
+    704
+  ],
+  "clearance": [
+    306,
+    465,
+    430,
+    656
+  ],
+  "covering": "auto",
+  "door": 2,
+  "door_px": [
+    368,
+    656
+  ],
+  "facade": [
+    48,
+    349,
+    687,
+    655
+  ],
+  "form": "auto",
+  "lot": [
+    5,
+    4
+  ],
+  "pivot_px": [
+    48,
+    656
+  ],
+  "recipe": {
+    "bays": [
+      {
+        "canopy": "shade",
+        "front": "folio",
+        "opening": "library"
+      },
+      {
+        "canopy": "lintel",
+        "front": "stack",
+        "opening": "library"
+      }
+    ],
+    "floors": 2,
+    "materials": [
+      "chestnut",
+      "slate"
+    ],
+    "name": "bookshop",
+    "roof": "stepped"
+  },
+  "roof": {
+    "core": [
+      299,
+      437
+    ],
+    "course": 22,
+    "covering": "earth",
+    "deck": 232,
+    "fixtures": [],
+    "material": "adobe",
+    "structure": "stepped",
+    "tone": -5,
+    "top": 129
+  },
+  "seed": 7,
+  "shell": {
+    "entry": [
+      299,
+      454,
+      437,
+      655
+    ],
+    "form": "arcade",
+    "foundation": 655,
+    "header": 454,
+    "plate": 349,
+    "posts": [
+      58,
+      299,
+      437,
+      673
+    ],
+    "sections": [
+      {
+        "floor": 644,
+        "legs": [
+          77,
+          273
+        ],
+        "level": 443,
+        "loft": 366,
+        "projection": 11,
+        "seat": [
+          58,
+          349,
+          299,
+          349
+        ],
+        "span": [
+          69,
+          281
+        ]
+      },
+      {
+        "floor": 616,
+        "legs": [
+          463,
+          654
+        ],
+        "level": 415,
+        "loft": 362,
+        "projection": 39,
+        "seat": [
+          437,
+          349,
+          673,
+          349
+        ],
+        "span": [
+          455,
+          662
+        ]
+      }
+    ],
+    "supports": [
+      [
+        77,
+        650
+      ],
+      [
+        273,
+        650
+      ],
+      [
+        463,
+        650
+      ],
+      [
+        654,
+        650
+      ],
+      [
+        302,
+        649
+      ],
+      [
+        434,
+        649
+      ]
+    ]
+  },
+  "streams": {
+    "color": 13973561657935992111,
+    "finish": 18009661838503868039,
+    "fittings": 14370938862468987626,
+    "structure": 12842724565130030350
+  },
+  "version": "0.2.0",
+  "world": "oasis"
+}

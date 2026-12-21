@@ -1,0 +1,5 @@
+{
+  "name": "coral-kingdom", "roof": "vault", "height": 218,
+  "wall": "earth", "door": "arch", "windows": "glass", "ornament": "pearls",
+  "cover": "verdigris", "body": "petal", "base": "tile", "trim": "honey"
+}

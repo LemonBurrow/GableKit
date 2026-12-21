@@ -1,0 +1,13 @@
+{
+  "name": "observatory", "roof": "pavilion", "floors": 2, "materials": ["slate"],
+  "bays": [
+    {"opening":"display","canopy":"lintel","front":"clear","art":{
+      "sill":[["box",-28,0,56,6,"slate"],["peak",-21,6,42,31,"brass"],
+        ["box",-4,30,8,13,"brass"],["box",-27,41,48,15,"slate"],
+        ["box",15,37,14,24,"brass"],["box",26,40,5,18,"ion"],["diamond",-16,56,13,21,"honey"]]}},
+    {"opening":"display","canopy":"shade","front":"clear","art":{
+      "sill":[["box",-24,0,48,6,"brass"],["box",-5,6,10,19,"brass"],
+        ["oval",-26,24,52,52,"ion"],["oval",-31,45,62,9,"honey"]],
+      "street":[["box",-21,0,42,6,"slate"],["peak",-16,6,32,18,"brass"],["diamond",-12,21,24,26,"ion"]]}}
+  ]
+}

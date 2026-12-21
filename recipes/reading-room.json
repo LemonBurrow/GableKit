@@ -1,0 +1,10 @@
+{
+  "name": "reading-room",
+  "roof": "pavilion",
+  "materials": ["terracotta", "chestnut"],
+  "floors": 2,
+  "bays": [
+    {"opening": "casement", "canopy": "lintel", "front": "chair"},
+    {"opening": "casement", "canopy": "lintel", "front": "desk"}
+  ]
+}

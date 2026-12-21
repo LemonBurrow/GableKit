@@ -1,0 +1,5 @@
+{
+  "name": "fairy-grove", "roof": "spire", "height": 288,
+  "wall": "posts", "door": "lattice", "windows": "arch", "ornament": "leaves",
+  "cover": "foliage", "body": "lime", "base": "oak", "trim": "brass"
+}

@@ -1,0 +1,558 @@
+{
+  "bays": [
+    {
+      "art": {
+        "sill": [
+          [
+            "box",
+            -30,
+            0,
+            60,
+            8,
+            "brass"
+          ],
+          [
+            "box",
+            -24,
+            8,
+            7,
+            64,
+            "brass"
+          ],
+          [
+            "box",
+            17,
+            8,
+            7,
+            64,
+            "brass"
+          ],
+          [
+            "box",
+            -26,
+            69,
+            52,
+            7,
+            "honey"
+          ],
+          [
+            "box",
+            -12,
+            8,
+            2,
+            60,
+            "lime"
+          ],
+          [
+            "box",
+            -6,
+            8,
+            2,
+            60,
+            "lime"
+          ],
+          [
+            "box",
+            0,
+            8,
+            2,
+            60,
+            "lime"
+          ],
+          [
+            "box",
+            6,
+            8,
+            2,
+            60,
+            "lime"
+          ],
+          [
+            "box",
+            12,
+            8,
+            2,
+            60,
+            "lime"
+          ]
+        ]
+      },
+      "canopy": "lintel",
+      "foot": [
+        174,
+        640
+      ],
+      "form": "reef",
+      "front": "clear",
+      "opening": "display",
+      "posts": [
+        58,
+        299
+      ],
+      "radius": 64,
+      "sill": 584,
+      "socket": [
+        174,
+        444
+      ],
+      "upper": null
+    },
+    {
+      "art": {
+        "sill": [
+          [
+            "box",
+            -30,
+            0,
+            60,
+            6,
+            "oak"
+          ],
+          [
+            "oval",
+            -20,
+            5,
+            40,
+            35,
+            "terracotta"
+          ],
+          [
+            "oval",
+            -14,
+            32,
+            28,
+            19,
+            "terracotta"
+          ],
+          [
+            "box",
+            -4,
+            46,
+            8,
+            27,
+            "oak"
+          ],
+          [
+            "box",
+            -7,
+            70,
+            14,
+            8,
+            "brass"
+          ],
+          [
+            "box",
+            -1,
+            15,
+            2,
+            60,
+            "lime"
+          ]
+        ],
+        "street": [
+          [
+            "box",
+            -26,
+            0,
+            52,
+            7,
+            "oak"
+          ],
+          [
+            "box",
+            -22,
+            7,
+            9,
+            20,
+            "brass"
+          ],
+          [
+            "box",
+            -10,
+            7,
+            9,
+            25,
+            "brass"
+          ],
+          [
+            "box",
+            2,
+            7,
+            9,
+            32,
+            "brass"
+          ],
+          [
+            "box",
+            14,
+            7,
+            9,
+            39,
+            "brass"
+          ]
+        ]
+      },
+      "canopy": "shade",
+      "foot": [
+        559,
+        638
+      ],
+      "form": "reef",
+      "front": "clear",
+      "opening": "display",
+      "posts": [
+        437,
+        673
+      ],
+      "radius": 57,
+      "sill": 582,
+      "socket": [
+        559,
+        444
+      ],
+      "upper": null
+    }
+  ],
+  "canvas": [
+    736,
+    704
+  ],
+  "clearance": [
+    306,
+    465,
+    430,
+    656
+  ],
+  "covering": "auto",
+  "door": 2,
+  "door_px": [
+    368,
+    656
+  ],
+  "facade": [
+    48,
+    415,
+    687,
+    655
+  ],
+  "form": "auto",
+  "lot": [
+    5,
+    4
+  ],
+  "pivot_px": [
+    48,
+    656
+  ],
+  "recipe": {
+    "bays": [
+      {
+        "art": {
+          "sill": [
+            [
+              "box",
+              -30,
+              0,
+              60,
+              6,
+              "oak"
+            ],
+            [
+              "oval",
+              -20,
+              5,
+              40,
+              35,
+              "terracotta"
+            ],
+            [
+              "oval",
+              -14,
+              32,
+              28,
+              19,
+              "terracotta"
+            ],
+            [
+              "box",
+              -4,
+              46,
+              8,
+              27,
+              "oak"
+            ],
+            [
+              "box",
+              -7,
+              70,
+              14,
+              8,
+              "brass"
+            ],
+            [
+              "box",
+              -1,
+              15,
+              2,
+              60,
+              "lime"
+            ]
+          ],
+          "street": [
+            [
+              "box",
+              -26,
+              0,
+              52,
+              7,
+              "oak"
+            ],
+            [
+              "box",
+              -22,
+              7,
+              9,
+              20,
+              "brass"
+            ],
+            [
+              "box",
+              -10,
+              7,
+              9,
+              25,
+              "brass"
+            ],
+            [
+              "box",
+              2,
+              7,
+              9,
+              32,
+              "brass"
+            ],
+            [
+              "box",
+              14,
+              7,
+              9,
+              39,
+              "brass"
+            ]
+          ]
+        },
+        "canopy": "shade",
+        "front": "clear",
+        "opening": "display"
+      },
+      {
+        "art": {
+          "sill": [
+            [
+              "box",
+              -30,
+              0,
+              60,
+              8,
+              "brass"
+            ],
+            [
+              "box",
+              -24,
+              8,
+              7,
+              64,
+              "brass"
+            ],
+            [
+              "box",
+              17,
+              8,
+              7,
+              64,
+              "brass"
+            ],
+            [
+              "box",
+              -26,
+              69,
+              52,
+              7,
+              "honey"
+            ],
+            [
+              "box",
+              -12,
+              8,
+              2,
+              60,
+              "lime"
+            ],
+            [
+              "box",
+              -6,
+              8,
+              2,
+              60,
+              "lime"
+            ],
+            [
+              "box",
+              0,
+              8,
+              2,
+              60,
+              "lime"
+            ],
+            [
+              "box",
+              6,
+              8,
+              2,
+              60,
+              "lime"
+            ],
+            [
+              "box",
+              12,
+              8,
+              2,
+              60,
+              "lime"
+            ]
+          ]
+        },
+        "canopy": "lintel",
+        "front": "clear",
+        "opening": "display"
+      }
+    ],
+    "floors": 1,
+    "materials": [
+      "terracotta"
+    ],
+    "name": "music-shop",
+    "roof": "garden"
+  },
+  "roof": {
+    "course": 22,
+    "covering": "shell",
+    "eaves": [
+      31,
+      704
+    ],
+    "fixtures": [],
+    "material": "verdigris",
+    "structure": "garden",
+    "tone": -5,
+    "top": 197
+  },
+  "seed": 7,
+  "shell": {
+    "entry": [
+      299,
+      454,
+      437,
+      655
+    ],
+    "form": "reef",
+    "foundation": 655,
+    "header": 454,
+    "plate": 415,
+    "posts": [
+      58,
+      299,
+      437,
+      673
+    ],
+    "sections": [
+      {
+        "floor": 640,
+        "legs": [
+          75,
+          274
+        ],
+        "level": 444,
+        "loft": 423,
+        "projection": 15,
+        "seat": [
+          58,
+          415,
+          299,
+          415
+        ],
+        "span": [
+          67,
+          282
+        ]
+      },
+      {
+        "floor": 638,
+        "legs": [
+          462,
+          656
+        ],
+        "level": 444,
+        "loft": 423,
+        "projection": 17,
+        "seat": [
+          437,
+          415,
+          673,
+          415
+        ],
+        "span": [
+          454,
+          664
+        ]
+      }
+    ],
+    "supports": [
+      [
+        75,
+        650
+      ],
+      [
+        274,
+        650
+      ],
+      [
+        462,
+        650
+      ],
+      [
+        656,
+        650
+      ],
+      [
+        302,
+        649
+      ],
+      [
+        434,
+        649
+      ]
+    ]
+  },
+  "streams": {
+    "color": 13973561657935992111,
+    "finish": 18009661838503868039,
+    "fittings": 14370938862468987626,
+    "structure": 12842724565130030350
+  },
+  "version": "0.2.0",
+  "world": {
+    "base": "tile",
+    "body": "petal",
+    "cover": "verdigris",
+    "door": "arch",
+    "height": 218,
+    "name": "coral-kingdom",
+    "ornament": "pearls",
+    "roof": "vault",
+    "trim": "honey",
+    "wall": "earth",
+    "windows": "glass"
+  },
+  "world_sha256": "e5b550c7c9fdd1c266b05018cec8068c6724b15f2964eff79536308f6f604b23"
+}
